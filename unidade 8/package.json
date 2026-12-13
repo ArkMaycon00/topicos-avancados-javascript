@@ -1,0 +1,20 @@
+{
+  "name": "unidade-8-portal-academico",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portal Acadêmico: integração de pilha, fila, repositório, cache, BST e grafo em TypeScript estrito",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "serve": "node scripts/serve.mjs",
+    "start": "npm run build && node scripts/serve.mjs",
+    "dev": "npm start",
+    "test": "tsx --test tests/unit/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
